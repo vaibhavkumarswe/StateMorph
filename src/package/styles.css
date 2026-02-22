@@ -1,0 +1,33 @@
+.state-morph {
+  display: block;
+  padding: 2rem; 
+}
+
+.state-morph__loading {
+  animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  padding: 2rem;
+  text-align: center;
+  color: #6b7280; 
+}
+
+.state-morph__error {
+  padding: 2rem;
+  text-align: center;
+  color: #ef4444; 
+}
+
+.state-morph__idle,
+.state-morph__empty {
+  padding: 2rem;
+  text-align: center;
+  color: #6b7280; 
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: .5;
+  }
+}
